@@ -1,0 +1,5 @@
+The Eiffel Tower is located in Paris, France. It was completed in 1889 and designed by Gustave Eiffel. The tower is 330 meters tall and was the tallest man-made structure in the world for 41 years.
+
+Machine learning is a subset of artificial intelligence that enables systems to learn from data without being explicitly programmed. Common types include supervised learning, unsupervised learning, and reinforcement learning.
+
+Python is a popular programming language for data science and machine learning due to its simplicity and large ecosystem of libraries like NumPy, Pandas, and scikit-learn.
